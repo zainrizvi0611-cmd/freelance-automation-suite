@@ -27,4 +27,4 @@
 1. **Open a Task Issue**: Click [**New Task Order**](https://github.com/zainrizvi0611-cmd/freelance-automation-suite/issues/new?template=order_task.md) and describe your task.
 2. **Upwork Direct Contract**: [Upwork Profile](https://www.upwork.com/freelancers/~0191be403aefe984cc)
 3. **Direct Email**: `sulaisulai7@gmail.com`
-4. **EVM Settlement Wallet**: `0x0970e4ad9Ff0a9A183e9c22de4664CC4A17804e6`
+4. **EVM Settlement Wallet**: `0x47d4adA20567cCC3121AcF749cf777Ac7F7d0B1e`
